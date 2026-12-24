@@ -9,3 +9,4 @@ Gestion des réservations des salles de l'école (TP DevOps, EMSI).
 mvn clean verify
 java -jar target/roombook-api-1.0.0-SNAPSHOT.jar
 ```
+Intégration continue : GitHub Actions (.github/workflows/ci.yml).
